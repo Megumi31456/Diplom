@@ -1,0 +1,134 @@
+html {
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #373737;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.visually-hidden {
+    position: fixed;
+    transform: scale(0);
+}
+
+.input-field {
+    height: 15px;
+    padding: 5px;
+    border: 0px;
+    background-color: #D9D9D9;
+    border-radius: 5px;
+}
+
+.header-item {
+    margin: 0 5px;
+}
+
+.page-link {
+    text-decoration: none;
+    color: white;
+    font-size: 32px;
+}
+
+.now-on {
+    font-weight: bold;
+}
+
+.now-off {
+    font-weight: lighter;
+}
+
+.reg-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background-color: #373737; 
+    z-index: 1000; 
+}
+
+.button {
+    height: 15px;
+    padding: 5px;
+    border: 0px;
+    background-color: #D9D9D9;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #4C4C4C;
+}
+
+.main-index {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-top: 50px; 
+}
+
+.profile-photo-reg {
+    margin-bottom: 2rem;
+}
+
+.profile-photo-reg img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.link-header-reg {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    padding: 0;
+    list-style: none;
+}
+
+.registration-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 300px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.input-field, .button {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.my-gray-modal .ant-btn-primary {
+    color: #111;
+    border-color: #aaa;
+    box-shadow: none;
+}
+
+.my-gray-modal .ant-btn-primary:hover, 
+.my-gray-modal .ant-btn-primary:focus {
+    background-color: #ddd;
+    color: #111;
+    border-color: #999;
+}
+

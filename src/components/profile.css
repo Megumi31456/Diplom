@@ -1,0 +1,72 @@
+html {
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #373737;
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.back-button {
+    flex-shrink: 0;
+}
+
+.username-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.username {
+    font-size: 32px;
+    color: white;
+    margin: 0;
+}
+
+.logout-button {
+    flex-shrink: 0;
+}
+
+.profile-main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+    width: 100%;
+}
+
+.create-BTN-container {
+    margin-bottom: 16px;
+}
+
+.collection-profile {
+    font-size: 30px;
+    margin: 16px;
+    color: white;
+}
+
+.saved-list {
+    margin-top: 16px;
+    width: 100%;
+}
+
+.sub-but {
+    margin-bottom: 20px;
+}
+

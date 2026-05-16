@@ -1,0 +1,24 @@
+.auth-parent {
+    background-image: url("../../public/Start_page.png");
+    background-size: cover;
+}
+.navigation-list {
+    display: flex;
+    justify-content: flex-end;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+.signUp-button {
+    margin: 10px;
+}
+.signIn-button {
+    margin: 10px;
+}
+.navigation-link {
+    margin: 10px;
+    font-size: 35px;
+    color: white;
+}
+

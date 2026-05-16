@@ -1,0 +1,60 @@
+.works-masonry {
+    display: flex;
+    margin-left: 15px;
+    width: auto;
+}
+.works-masonry-column {
+    padding-left: -15px;
+    background-clip: padding-box;
+}
+.ideas-masonry {
+    display: flex;
+    margin-left: -15px;
+    width: auto;
+}
+.ideas-masonry-column {
+    padding-left: 15px;
+    background-clip: padding-box;
+}
+.work-card {
+    display: inline-block;
+    width: 290px;
+    margin: 12px;
+    background: #f0f0f0;
+    border-radius: 8px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.work-item {
+    margin-bottom: 12px;
+}
+.work-text {
+    display: block;
+    text-align: justify;
+    font-size: 14px;
+}
+.work-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+.work-tags {
+    display: inline-block;
+    background-color: #c3c0c0;
+    border-radius: 16px;
+    padding: 4px 12px;
+    margin: 4px 4px 0 0;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1;
+    white-space: nowrap;
+}
+button {
+    border-radius: 10px;
+    background-color: rgb(183, 123, 123);
+    color: white;
+    border: none;
+    padding: 3px 20px;
+    cursor: pointer;
+  }
