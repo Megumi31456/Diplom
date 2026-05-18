@@ -35,7 +35,6 @@ export default function WorksPage() {
         <div className="page-links-container">
           <ul className="link-header">
             <li className="header-item"><a className="page-link now-on">Works </a></li>
-            <li className="header-item"><a className="page-link now-off" href="/ideas">/ ideas</a></li>
           </ul>
         </div>
       </header>

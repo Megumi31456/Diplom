@@ -72,7 +72,6 @@ export default async function ProfilePage() {
                 </div>
                 <div className="create BTN-container">
                     <Button href="/profile/create_work" style={{marginRight: 24}}>Create work</Button>
-                    <Button href="/profile/create_idea" style={{marginLeft: 24}}>Create idea</Button>
                 </div>
                 <div className="collection-profile">Your collection</div>
                 <div className="saved-list">
